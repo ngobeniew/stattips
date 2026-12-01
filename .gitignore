@@ -1,0 +1,5 @@
+/server/vendor/
+/server/data/
+/.claude/
+.env
+*.log

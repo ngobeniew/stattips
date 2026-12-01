@@ -1,0 +1,13 @@
+{
+    "name": "stattips/football-predictor",
+    "description": "Football betting prediction system",
+    "type": "project",
+    "require": {
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "autoload": {
+        "files": [
+            "config.php"
+        ]
+    }
+}
