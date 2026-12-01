@@ -22,7 +22,7 @@ $BETTING_URLS = [
     'la_liga'        => '',
 
 
-    'ligue_1'        => 'https://www.betway.co.za/sportsapi/br/v1/BetBook/Filtered/?countryCode=ZA&sportId=soccer&Skip=0&Take=20&cultureCode=en-US&isEsport=false&boostedOnly=false&SortOrder=League&marketTypes=%5BWin%2FDraw%2FWin%5D&marketTypes=%5BBoth%20Teams%20To%20Score%5D&marketTypes=%5BDouble%20Chance%5D&marketTypes=%5BDraw%20No%20Bet%5D&marketTypes=Total%20Goals&marketTypes=Last%20Goal&marketTypes=Booking%201X2&marketTypes=Corner%201X2&marketTypes=Sending%20Off&marketTypes=%5BTotal%20Goals%5D%20%5BOdd%2FEven%5D&RegionAndLeagueIds[0].regionId=france&RegionAndLeagueIds[0].leagueId=ligue-1',
+    'ligue_1'        => '',
 
 
     'eredivisie'     => '',

@@ -35,9 +35,9 @@ Each URL should return JSON with this structure:
 }
 ```
 
-**Line 31: Update API-Football Key** (REQUIRED for fixtures & stats)
-```php
-define('API_FOOTBALL_KEY', 'your_api_key_here');
+**Set the API-Football key** (required for fixtures and team statistics)
+```powershell
+$env:API_FOOTBALL_KEY = 'your-key'
 ```
 
 Get your key at: https://www.api-football.com/
